@@ -1,5 +1,5 @@
 # 💫 About Me:
-DevOps specialist from germany, fluent in sarcasm and several programming languages.
+DevOps specialist from Germany, fluent in sarcasm and several programming languages.
 
 Most of my repos are private until I find a better way to hide my self-hosted runner.
 
@@ -18,9 +18,18 @@ Most of my repos are private until I find a better way to hide my self-hosted ru
 ![Java (OpenJDK)](https://img.shields.io/badge/Java-%23007396.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Groovy](https://img.shields.io/badge/Groovy-%234298B8.svg?style=for-the-badge&logo=apachegroovy&logoColor=%23F7DF1E) 
 ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=%23F7DF1E) 
-![Express)](https://img.shields.io/badge/Express-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![PUG)](https://img.shields.io/badge/Pug-%23A86454.svg?style=for-the-badge&logo=pug&logoColor=white)
+![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
+![Express](https://img.shields.io/badge/Express-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
+![Pug](https://img.shields.io/badge/Pug-%23A86454.svg?style=for-the-badge&logo=pug&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
+
+![Grafana](https://img.shields.io/badge/Grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
+![InfluxDB](https://img.shields.io/badge/InfluxDB-%2322F6C8.svg?style=for-the-badge&logo=influxdb&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%234169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![Terraform](https://img.shields.io/badge/Terraform-%237B42BC.svg?style=for-the-badge&logo=terraform&logoColor=white)
+![Traefik](https://img.shields.io/badge/Traefik-%2324A1C1.svg?style=for-the-badge&logo=traefikproxy&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ![JIRA](https://img.shields.io/badge/Jira-%230052CC.svg?style=for-the-badge&logo=jirasoftware&logoColor=white) 
 ![Confluence](https://img.shields.io/badge/Confluence-%23172B4D.svg?style=for-the-badge&logo=confluence&logoColor=white) 
